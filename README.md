@@ -10,6 +10,8 @@ A lightweight Google reviews widget with a Gutenberg block, a shortcode, smart c
 🌐 **Website:** [elephantaagency.com](https://elephantaagency.com/digital-products/elephanta-review-slider-for-google-reviews)
 ⬇️ **Download:** [Latest release](../../releases) · [Gumroad](https://elephantaagency.gumroad.com/l/viexx)
 
+![Google Reviews slider for WordPress – rating summary and review cards](screenshots/elephanta-review-slider-6.jpg)
+
 ---
 
 ## ✨ Features
@@ -27,6 +29,28 @@ A lightweight Google reviews widget with a Gutenberg block, a shortcode, smart c
 - **Multiple locations:** `[elephanta_reviews place_id="..."]`
 - Optional review language (en, de, fr, pt-BR …)
 - Theme template overrides and developer filters
+
+## 📸 Screenshots
+
+**Connected to Google** – business name, average rating and total reviews shown in the connection status. The API key is masked.
+
+![Connected to Google Places API](screenshots/elephanta-review-slider-5.jpg)
+
+**Settings: Google connection** – add your Places API key and Place ID, choose language and cache time.
+
+![Google connection settings](screenshots/elephanta-review-slider-1.png)
+
+**Settings: Reviews and rating summary** – minimum rating, show/hide fields, date format, "Read more" and card layout.
+
+![Review and rating summary settings](screenshots/elephanta-review-slider-2.jpg)
+
+**Settings: Slider and card style** – cards per view for desktop, tablet and mobile, autoplay, loop, arrows, dots, colors, border and shadow.
+
+![Slider and card style settings](screenshots/elephanta-review-slider-3.jpg)
+
+**Settings: Section heading** – custom title with SEO heading level (H1–H6) and description.
+
+![Section heading settings](screenshots/elephanta-review-slider-4.jpg)
 
 ## 🚀 Why this plugin?
 
